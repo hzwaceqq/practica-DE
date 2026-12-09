@@ -1,0 +1,111 @@
+{
+  "variant": "A",
+  "companyName": "ШагМаркет",
+  "categories": [
+    { "id": 1, "name": "Кроссовки" },
+    { "id": 2, "name": "Ботинки" },
+    { "id": 3, "name": "Туфли" },
+    { "id": 4, "name": "Сандалии" }
+  ],
+  "users": [
+    { "id": 1, "login": "client1", "fullName": "Иванов Алексей Сергеевич", "role": "client" },
+    { "id": 2, "login": "client2", "fullName": "Смирнова Елена Дмитриевна", "role": "client" },
+    { "id": 3, "login": "manager1", "fullName": "Петров Максим Андреевич", "role": "manager" },
+    { "id": 4, "login": "admin1", "fullName": "Козлова Ольга Викторовна", "role": "admin" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Кроссовки беговые AirRun",
+      "description": "Лёгкие беговые кроссовки с амортизирующей подошвой для города и зала.",
+      "price": 5600,
+      "image": "/images/airrun.svg",
+      "manufacturerName": "StepPro",
+      "composition": "Сетка, полиуретан, EVA-подошва",
+      "categoryId": 1,
+      "variants": [
+        { "id": 101, "size": "40", "quantity": 3 },
+        { "id": 102, "size": "41", "quantity": 4 },
+        { "id": 103, "size": "42", "quantity": 5 },
+        { "id": 104, "size": "43", "quantity": 0 }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ботинки зимние Nordic Boot",
+      "description": "Утеплённые зимние ботинки с противоскользящим протектором.",
+      "price": 11200,
+      "image": "/images/nordic.svg",
+      "manufacturerName": "Ralf Ringer",
+      "composition": "Натуральная кожа, натуральный мех, ТЭП",
+      "categoryId": 2,
+      "variants": [
+        { "id": 201, "size": "41", "quantity": 1 },
+        { "id": 202, "size": "42", "quantity": 2 },
+        { "id": 203, "size": "43", "quantity": 0 }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Туфли Classic Derby",
+      "description": "Классические дерби для офиса и деловых встреч.",
+      "price": 7600,
+      "image": null,
+      "manufacturerName": "Rieker",
+      "composition": "Натуральная кожа, текстильная подкладка",
+      "categoryId": 3,
+      "variants": [
+        { "id": 301, "size": "40", "quantity": 2 },
+        { "id": 302, "size": "42", "quantity": 3 }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Кроссовки треккинговые Urban Trail",
+      "description": "Влагозащитные кроссовки для пересечённой местности и походов.",
+      "price": 12800,
+      "image": "/images/trail.svg",
+      "manufacturerName": "Salomon",
+      "composition": "Мембрана Gore-Tex, синтетика, резина",
+      "categoryId": 1,
+      "variants": [
+        { "id": 401, "size": "39", "quantity": 2 },
+        { "id": 402, "size": "40", "quantity": 4 },
+        { "id": 403, "size": "41", "quantity": 3 }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Сандалии Breeze Comfort",
+      "description": "Летние сандалии с регулируемыми ремешками для длительных прогулок.",
+      "price": 4600,
+      "image": "/images/breeze.svg",
+      "manufacturerName": "Rieker",
+      "composition": "Нубук, анатомическая стелька, полиуретан",
+      "categoryId": 4,
+      "variants": [
+        { "id": 501, "size": "38", "quantity": 2 },
+        { "id": 502, "size": "39", "quantity": 0 }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "orderDate": "2026-11-15",
+      "items": [
+        { "id": 1001, "variantId": 402, "productId": 4, "quantity": 1, "unitPrice": 12800 },
+        { "id": 1002, "variantId": 501, "productId": 5, "quantity": 1, "unitPrice": 4600 }
+      ]
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "orderDate": "2026-09-12",
+      "items": [
+        { "id": 1003, "variantId": 101, "productId": 1, "quantity": 1, "unitPrice": 5600 }
+      ]
+    }
+  ]
+}
